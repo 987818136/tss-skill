@@ -4,3 +4,4 @@
 git仓库-https://github.com/987818136/tss-skill.git 
 
 # 提交记录
+**2026:04:01 00:00 tss：feat: 新增项目说明文档和get-project技能**
